@@ -1,0 +1,11 @@
+[package]
+name = "ov-rs"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+openvino = { version = "0.9", features = ["runtime-linking"] }
+anyhow = "1"
+ndarray = "0.16.1"
+rand = "0.9.1"
+clap = {version = "4.5.40", features = ["derive"]}
